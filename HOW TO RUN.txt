@@ -1,0 +1,31 @@
+PDF COMPRESSOR - HOW TO RUN
+
+WINDOWS (EXE VERSION)
+
+1.  Put your PDF file inside this folder.
+
+2.  Rename the PDF file to:
+
+    convert.pdf
+
+3.  Double click the EXE file.
+
+4.  Choose compression level:
+
+    1 = Light (Better quality) 2 = Medium (Balanced) 3 = Aggressive
+    (Maximum compression)
+
+5.  Wait for compression to finish.
+
+6.  Your new compressed file will be:
+
+    convert_compressed.pdf
+
+IMPORTANT:
+
+-   The PDF file name must be exactly: convert.pdf
+-   Do not rename the EXE file.
+-   Keep everything inside the same folder.
+-   Aggressive mode may reduce quality.
+
+Done 😎
